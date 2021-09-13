@@ -1,7 +1,10 @@
 ***Fella Wiki
 <details>
-<summary>Basic</summary>
-
+<summary>Leader</summary>
 * [Take Attendance for Small Group](https://github.com/leiffen/Fella/wiki/Take-Attendance-for-Small-Group)
-* [Take Attendance for Small Group](www.google.ca)
+* [Add new member for Small Group](www.google.ca)
+</details>
+<summary>Committee/Coach</summary>
+* [Take Attendance for Fellowship](https://github.com/leiffen/Fella/wiki/Take-Attendance-for-Small-Group)
+* [Add new member](www.google.ca)
 </details>
