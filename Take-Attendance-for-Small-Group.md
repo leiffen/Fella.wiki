@@ -1,3 +1,4 @@
-Tab: Dashboard 
-Under Groups, Open the small group you for attendance
-Take Attendance
+1. Select `Dashboard` Tab
+2. Select `Take Attendance`
+3. Select all the members that attended
+4. Click `Submit Attendance` and `Submit`
