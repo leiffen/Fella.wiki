@@ -12,7 +12,7 @@
 <details>
   <summary>Community</summary>
 
-* [Create New Post]((https://github.com/leiffen/Fella/wiki/Create-new-post)
+* [Create New Post](https://github.com/leiffen/Fella/wiki/Create-new-post)
 * [Create New Prayer Request](https://github.com/leiffen/Fella/wiki/Create-new-prayer-request)
 
 </details>
@@ -38,11 +38,13 @@
 </details>
 
 <details>
-  <summary>Survey</summary>
+  <summary>
+    <a href="https://github.com/leiffen/Fella/wiki/Survey">Survey</a> 
+  </summary>
+</details>
 
-* [Create New Survey](https://github.com/leiffen/Fella/wiki/Create-new-survey)
-* [Survey Options](https://github.com/leiffen/Fella/wiki/Create-new-survey)
-* [Question Options](https://github.com/leiffen/Fella/wiki/Create-new-survey)
-* [View Surveys](https://github.com/leiffen/Fella/wiki/Create-new-survey)
-
+<details>
+  <summary>
+    <a href="https://github.com/leiffen/Fella/wiki/Chat">Chat</a>
+  </summary>
 </details>
