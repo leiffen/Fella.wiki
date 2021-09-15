@@ -5,7 +5,7 @@
 
 * [Register to Fella](https://github.com/leiffen/Fella/wiki/Register-to-fella)
 * [Switching between Fellowships](https://github.com/leiffen/Fella/wiki/Switching-between-fellowships)
-* [Changing Language](https://github.com/leiffen/Fella/wiki/Change-language)
+* [Changing Language](https://github.com/leiffen/Fella/wiki/Changing-language)
 
 </details>
 
@@ -29,7 +29,7 @@
   <summary>Committee Coach</summary>
 
 * [Take Fellowship Attendance](https://github.com/leiffen/Fella/wiki/Take-fellowship-attendance)
-* [Take Small Group Attendance](https://github.com/leiffen/Fella/wiki/Take-Attendance-for-Small-Group-(Committee-Coach))
+* [Take Small Group Attendance](https://github.com/leiffen/Fella/wiki/Take-small-group-attendance-(Committee-Coach))
 * [Add new member](https://github.com/leiffen/Fella/wiki/Add-new-member-(Committee-Coach))
 * [Create Program](https://github.com/leiffen/Fella/wiki/Create-program)
 * [Create Announcement](https://github.com/leiffen/Fella/wiki/Create-announcement)
