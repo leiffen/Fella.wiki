@@ -34,6 +34,7 @@
 * [Create Program](https://github.com/leiffen/Fella/wiki/Create-program)
 * [Create Announcement](https://github.com/leiffen/Fella/wiki/Create-announcement)
 * [Export Reports](https://github.com/leiffen/Fella/wiki/Export-reports)
+* [Reset For New Groups](https://github.com/leiffen/Fella/wiki/Reset-for-new-groups)
 
 </details>
 
